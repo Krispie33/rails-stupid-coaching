@@ -1,0 +1,16 @@
+<div class="container mt-5">
+  <h1>Stupid Coaching</h1>
+  <div class="card bg-light mb-3 border-0 border-start border-secondary border-5 shadow-sm">
+    <div class="card-body">
+      <p><%= @question %></p>
+      <p class="fst-italic">- You</p>
+    </div>
+  </div>
+  <div class="card bg-warning-subtle mb-3 border-0 border-start border-secondary border-5 shadow-sm">
+    <div class="card-body">
+      <p class="fw-bold"><%= @answer %></p>
+      <p class="fst-italic">- Your coach</p>
+    </div>
+  </div>
+  <%= link_to "Ask a new question", ask_path %>
+</div>
